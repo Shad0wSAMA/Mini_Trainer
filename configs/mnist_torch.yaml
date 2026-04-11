@@ -1,0 +1,11 @@
+backend: torch
+experiment_name: cifar10_torch_baseline
+dataset: mnist
+model: SimpleCNN
+batch_size: 64
+learning_rate: 0.001
+epochs: 10
+num_classes: 10
+device: cpu
+seed: 42
+output_dir: outputs/mnist_torch

@@ -1,0 +1,4 @@
+venv/
+data/
+data/cifar-10-batches-py
+data/MNIST

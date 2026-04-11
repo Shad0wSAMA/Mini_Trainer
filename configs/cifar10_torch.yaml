@@ -1,7 +1,7 @@
 backend: torch
 experiment_name: cifar10_torch_baseline
 dataset: cifar10
-model: simple_cnn
+model: SimpleCNN
 batch_size: 64
 learning_rate: 0.001
 epochs: 10

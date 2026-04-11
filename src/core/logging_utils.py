@@ -5,7 +5,7 @@ def get_logger(name: str = "trainer") -> logging.Logger:
     if logger.handlers:
         return logger
     logger.setLevel(logging.INFO)
-    handler = logger.streamHandler()
+    handler = logging.StreamHandler()
     formatter = logging.Formatter(
         fmt="%(asctime)s | %(levelname)s | %(name)s | %(message)s",
         datefmt="%H:%M:%S",
